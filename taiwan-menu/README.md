@@ -1,0 +1,2 @@
+# Les saveurs de Taïwan
+Open index.html or publish the folder to GitHub Pages. No dependencies. data.js contains translations. images/ contains original SVG illustrations, replace with photos and update paths if desired. Speech uses browser/OS voices; availability varies. All mode plays French for continuous playback; individual lines play their own language. Clipboard works best on HTTPS or localhost.
