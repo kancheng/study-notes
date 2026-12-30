@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Présentation orale de Taoyuan, en cinq langues.">
+<title>À la découverte de Taoyuan</title>
+<link rel="stylesheet" href="style.css">
+<script src="content.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="#top"><span class="mark">T</span> Taoyuan<span class="brand-dot">.</span></a><button id="theme" class="quiet" type="button" aria-label="Mode sombre"><span aria-hidden="true">☾</span> <span id="themeLabel">Sombre</span></button></div></header>
+<main id="top" class="wrap">
+<section class="hero"><div class="hero-text"><p class="eyebrow">MON EXPOSÉ ORAL · A1–A2</p><h1 id="title">À la découverte de Taoyuan</h1><p class="subtitle" id="subtitle">Deux lieux, une histoire · Français oral A1–A2</p><nav class="jump" id="jump" aria-label="Sections"></nav></div><div class="hero-photos"><img src="images/cafe.jpg" alt="Come True Coffee"><img src="images/shrine.jpg" alt="Sanctuaire de Taoyuan"></div></section>
+<section class="controls" aria-label="Options de lecture">
+ <div class="tabs" role="group" aria-label="Langue" id="languages"></div>
+ <div class="toolbar"><button class="primary" id="playAll">▶　Tout écouter</button><button id="stop">■ Arrêter</button><button id="copyAll">▱ Copier le texte</button><label class="speed">Vitesse <select id="speed" aria-label="Vitesse"><option value=".65">0,65×</option><option value=".8" selected>0,8×</option><option value="1">1×</option><option value="1.15">1,15×</option></select></label></div>
+ <p class="hint" id="notice">Cliquez sur une phrase pour l’écouter. En mode « Toutes », la lecture complète est en français.</p>
+</section>
+<div id="lesson"></div>
+<footer><p>Photographies et sources disponibles dans chaque lieu.</p><a href="#top">Retour en haut ↑</a></footer>
+</main>
+<button id="toTop" title="Retour en haut" aria-label="Retour en haut" hidden>↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript>Veuillez activer JavaScript pour utiliser cette présentation.</noscript>
+</body></html>
